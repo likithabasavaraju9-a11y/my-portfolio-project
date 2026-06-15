@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Likitha | CloudNeoStar Journey</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">☁</span>
+      <span>Likitha</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#project">Project</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="badge">☁ CloudNeoStar Cohort</div>
+      <h1 class="hero-title">
+        <span class="line1">Hi, I'm <span class="name-glow">Likitha</span></span>
+        <span class="line2">My <span class="gradient-text">Cloud Journey</span></span>
+        <span class="line3">Begins Here</span>
+      </h1>
+      <p class="hero-sub">30 Days · Cloud Computing · AWS · Real Projects</p>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="30">0</span><span class="stat-label">Days</span></div>
+        <div class="stat"><span class="stat-num" data-target="7">0</span><span class="stat-label">Completed</span></div>
+        <div class="stat"><span class="stat-num" data-target="6">0</span><span class="stat-label">Topics</span></div>
+        <div class="stat"><span class="stat-num" data-target="1">0</span><span class="stat-label">Project</span></div>
+      </div>
+      <a href="#journey" class="cta-btn">
+        <span>Explore Journey</span>
+        <i class="fas fa-arrow-down"></i>
+      </a>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-ring ring1">
+        <div class="orbit-icon"><i class="fab fa-aws"></i></div>
+      </div>
+      <div class="orbit-ring ring2">
+        <div class="orbit-icon"><i class="fas fa-cloud"></i></div>
+      </div>
+      <div class="orbit-ring ring3">
+        <div class="orbit-icon"><i class="fas fa-server"></i></div>
+      </div>
+      <div class="center-sphere">
+        <span>☁</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="section-header">
+      <span class="section-tag">Who Am I</span>
+      <h2>About <span class="gradient-text">Me</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="about-icon"><i class="fas fa-user-astronaut"></i></div>
+        <h3>The Explorer</h3>
+        <p>Passionate learner diving deep into the world of cloud computing, starting from the very basics of the internet to deploying real-world applications on AWS.</p>
+      </div>
+      <div class="about-card featured">
+        <div class="about-avatar">L</div>
+        <h3>Likitha</h3>
+        <p>CloudNeoStar Cohort Member</p>
+        <div class="skills-wrap">
+          <span class="skill-tag">Cloud Computing</span>
+          <span class="skill-tag">AWS</span>
+          <span class="skill-tag">Networking</span>
+          <span class="skill-tag">DNS</span>
+          <span class="skill-tag">S3</span>
+          <span class="skill-tag">CloudFront</span>
+          <span class="skill-tag">EC2</span>
+        </div>
+      </div>
+      <div class="about-card">
+        <div class="about-icon"><i class="fas fa-rocket"></i></div>
+        <h3>The Builder</h3>
+        <p>From learning concepts to deploying live websites using S3, CloudFront & EC2 — building real cloud infrastructure with every passing day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey Section -->
+  <section id="journey">
+    <div class="section-header">
+      <span class="section-tag">30-Day Cohort</span>
+      <h2>My <span class="gradient-text">Learning Journey</span></h2>
+      <p class="section-desc">7 days completed — every day a new discovery in the cloud universe</p>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-label"><span>Progress</span><span>7 / 30 Days</span></div>
+      <div class="progress-track">
+        <div class="progress-fill" style="width: 0%" data-width="23.3%"></div>
+      </div>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item left" data-day="1">
+        <div class="timeline-dot"><span>1</span></div>
+        <div class="timeline-card">
+          <div class="card-header">
+            <div class="day-badge">Day 01</div>
+            <div class="card-icon"><i class="fas fa-globe"></i></div>
+          </div>
+          <h3>The Internet & Modern Apps</h3>
+          <p>Discovered how the internet works, what websites really are, and how modern applications are structured from client to server.</p>
+          <div class="tags">
+            <span>Internet</span><span>Websites</span><span>Modern Apps</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item right" data-day="2">
+        <div class="timeline-dot"><span>2</span></div>
+        <div class="timeline-card">
+          <div class="card-header">
+            <div class="day-badge">Day 02</div>
+            <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+          </div>
+          <h3>Networking Fundamentals</h3>
+          <p>Explored IP addresses, how data moves across networks, and the role data centers play in keeping the internet alive.</p>
+          <div class="tags">
+            <span>Networking</span><span>IP Addresses</span><span>Data Centers</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item left" data-day="3">
+        <div class="timeline-dot"><span>3</span></div>
+        <div class="timeline-card">
+          <div class="card-header">
+            <div class="day-badge">Day 03</div>
+            <div class="card-icon"><i class="fas fa-cloud"></i></div>
+          </div>
+          <h3>Cloud Computing Fundamentals</h3>
+          <p>Understood the core concepts of cloud computing — what the cloud is, its service models (IaaS, PaaS, SaaS) and why businesses are moving to it.</p>
+          <div class="tags">
+            <span>Cloud</span><span>IaaS</span><span>PaaS</span><span>SaaS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item right" data-day="4">
+        <div class="timeline-dot"><span>4</span></div>
+        <div class="timeline-card">
+          <div class="card-header">
+            <div class="day-badge">Day 04</div>
+            <div class="card-icon"><i class="fas fa-satellite-dish"></i></div>
+          </div>
+          <h3>DNS Servers & HTTP/HTTPS</h3>
+          <p>Learned how DNS servers translate domain names into IP addresses and the critical differences between HTTP and HTTPS protocols.</p>
+          <div class="tags">
+            <span>DNS</span><span>HTTP</span><span>HTTPS</span><span>Protocols</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item left" data-day="5">
+        <div class="timeline-dot"><span>5</span></div>
+        <div class="timeline-card">
+          <div class="card-header">
+            <div class="day-badge">Day 05</div>
+            <div class="card-icon"><i class="fab fa-aws"></i></div>
+          </div>
+          <h3>AWS Introduction</h3>
+          <p>Got introduced to Amazon Web Services — the world's leading cloud platform, its global infrastructure, regions, availability zones, and edge locations.</p>
+          <div class="tags">
+            <span>AWS</span><span>Global Infrastructure</span><span>Regions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item right" data-day="6">
+        <div class="timeline-dot"><span>6</span></div>
+        <div class="timeline-card">
+          <div class="card-header">
+            <div class="day-badge">Day 06</div>
+            <div class="card-icon"><i class="fas fa-hard-hat"></i></div>
+          </div>
+          <h3>Cloud Engineer Fundamentals</h3>
+          <p>Understood what it takes to be a cloud engineer — the skills, responsibilities, tools, and the career roadmap in the cloud industry.</p>
+          <div class="tags">
+            <span>Cloud Engineer</span><span>Skills</span><span>Career</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item left" data-day="7">
+        <div class="timeline-dot special"><span>7</span></div>
+        <div class="timeline-card highlight-card">
+          <div class="card-header">
+            <div class="day-badge special-badge">Day 07 🚀</div>
+            <div class="card-icon pulse-icon"><i class="fas fa-rocket"></i></div>
+          </div>
+          <h3>Hands-On: Website Deployment</h3>
+          <p>Deployed a live website using the AWS trio — S3 for storage, CloudFront for global CDN delivery, and EC2 for compute. Real cloud, real deployment!</p>
+          <div class="tags">
+            <span class="tag-special">S3</span>
+            <span class="tag-special">CloudFront</span>
+            <span class="tag-special">EC2</span>
+            <span class="tag-special">Hands-On</span>
+          </div>
+          <div class="achievement">
+            <i class="fas fa-trophy"></i> First Cloud Deployment Complete!
+          </div>
+        </div>
+      </div>
+
+      <!-- Upcoming -->
+      <div class="upcoming-block">
+        <div class="upcoming-icon"><i class="fas fa-calendar-week"></i></div>
+        <div>
+          <h3>Every Sunday — Special Projects</h3>
+          <p>Each Sunday throughout the 30-day cohort, we tackle unique hands-on projects that apply the week's learnings in real-world scenarios. The journey continues...</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Project Spotlight -->
+  <section id="project">
+    <div class="section-header">
+      <span class="section-tag">Week 1 Project</span>
+      <h2>Project <span class="gradient-text">Spotlight</span></h2>
+    </div>
+    <div class="project-card">
+      <div class="project-left">
+        <div class="project-badge">Day 7 Hands-On</div>
+        <h2>Static Website Deployment on AWS</h2>
+        <p>Deployed a fully functional static website using three core AWS services, experiencing a real-world cloud deployment workflow from start to finish.</p>
+        <div class="project-stack">
+          <div class="stack-item">
+            <i class="fas fa-bucket"></i>
+            <div>
+              <strong>Amazon S3</strong>
+              <span>Static file storage & hosting</span>
+            </div>
+          </div>
+          <div class="stack-item">
+            <i class="fas fa-bolt"></i>
+            <div>
+              <strong>CloudFront CDN</strong>
+              <span>Global content delivery</span>
+            </div>
+          </div>
+          <div class="stack-item">
+            <i class="fas fa-server"></i>
+            <div>
+              <strong>EC2 Instance</strong>
+              <span>Compute & backend server</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-metrics">
+          <div class="metric"><span>🌍</span><div><strong>Global</strong><small>CDN Delivery</small></div></div>
+          <div class="metric"><span>⚡</span><div><strong>Fast</strong><small>Load Times</small></div></div>
+          <div class="metric"><span>🔒</span><div><strong>Secure</strong><small>HTTPS</small></div></div>
+        </div>
+      </div>
+      <div class="project-right">
+        <div class="arch-diagram">
+          <div class="arch-node user-node"><i class="fas fa-user"></i><span>User</span></div>
+          <div class="arch-arrow">→</div>
+          <div class="arch-node cf-node"><i class="fas fa-bolt"></i><span>CloudFront</span></div>
+          <div class="arch-arrow">→</div>
+          <div class="arch-node s3-node"><i class="fas fa-bucket"></i><span>S3</span></div>
+          <div class="arch-flow">
+            <div class="arch-arrow down-arrow">↓</div>
+            <div class="arch-node ec2-node"><i class="fas fa-server"></i><span>EC2</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's Next -->
+  <section id="next">
+    <div class="section-header">
+      <span class="section-tag">The Road Ahead</span>
+      <h2>What's <span class="gradient-text">Coming Next</span></h2>
+    </div>
+    <div class="next-grid">
+      <div class="next-card">
+        <div class="next-num">23</div>
+        <div class="next-icon"><i class="fas fa-road"></i></div>
+        <h3>Days Remaining</h3>
+        <p>23 more days of learning, building, and growing in the cloud ecosystem.</p>
+      </div>
+      <div class="next-card">
+        <div class="next-icon"><i class="fas fa-database"></i></div>
+        <h3>RDS & DynamoDB</h3>
+        <p>Exploring cloud databases — relational and NoSQL solutions on AWS.</p>
+      </div>
+      <div class="next-card">
+        <div class="next-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>IAM & Security</h3>
+        <p>Identity management, roles, policies, and cloud security best practices.</p>
+      </div>
+      <div class="next-card">
+        <div class="next-icon"><i class="fas fa-code-branch"></i></div>
+        <h3>DevOps & CI/CD</h3>
+        <p>Automating deployments with pipelines, Docker, and cloud-native tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="section-header">
+      <span class="section-tag">Get In Touch</span>
+      <h2>Let's <span class="gradient-text">Connect</span></h2>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h3>Likitha</h3>
+        <p>CloudNeoStar Cohort Member | Aspiring Cloud Engineer</p>
+        <p>On a 30-day mission to master cloud computing. Always open to connecting with fellow cloud enthusiasts and tech professionals!</p>
+        <div class="social-links">
+          <a href="#" class="social-btn linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          <a href="#" class="social-btn github"><i class="fab fa-github"></i> GitHub</a>
+          <a href="#" class="social-btn twitter"><i class="fab fa-twitter"></i> Twitter</a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <form id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Your Message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo"><span class="logo-icon">☁</span> Likitha · CloudNeoStar</div>
+      <p>Built with passion during the 30-Day Cloud Journey ✨</p>
+      <p class="footer-copy">© 2025 Likitha. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
